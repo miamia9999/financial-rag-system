@@ -24,3 +24,5 @@ Financial reports are long, dense, and time-consuming to review manually. This p
 1. Install packages:
 bash
 pip install sentence-transformers faiss-cpu huggingface-hub numpy
+## Author
+Mai Huynh — Business IT Graduate, Haaga-Helia University of Applied Sciences
